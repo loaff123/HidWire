@@ -1,5 +1,9 @@
 # HidWire
 
+[Mouse report explorer](https://loaff123.github.io/HidWire/) · Drag either cursor to see how swapping the X and Y declarations changes the interpretation of the same five bytes.
+
+[鼠标报告演示](https://loaff123.github.io/HidWire/#zh) · 拖动任一光标，看看同样的五个字节在交换 X 和 Y 的定义后会产生怎样的位移。
+
 Compare two exported HID report descriptors before a firmware rewrite. HidWire
 checks whether they describe the **same supported scalar wire contract**, and
 produces replayable raw-report counterexamples when integer extraction changes.
